@@ -1,0 +1,3 @@
+.DS_Store
+# Zed prompt library (binary LMDB database, machine-local)
+zed/prompts/
