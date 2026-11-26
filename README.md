@@ -1,11 +1,9 @@
-# dotfiles
-
-## Zed
+# zed-config
 
 Set up on a new machine or user account:
 
 ```bash
-git clone https://github.com/<you>/dotfiles.git ~/dotfiles
+git clone https://github.com/iGlody/zed-config.git ~/dotfiles
 mv ~/.config/zed ~/.config/zed.bak 2>/dev/null
 mkdir -p ~/.config
 ln -s ~/dotfiles/zed ~/.config/zed
